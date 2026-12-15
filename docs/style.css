@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0;color:#f0f6ff;background:#060e16;font:15px system-ui,sans-serif;color-scheme:dark}
+main{max-width:500px;margin:auto;padding:calc(16px + max(env(safe-area-inset-top),var(--tg-content-safe-area-inset-top,0px))) 18px calc(18px + env(safe-area-inset-bottom));background:radial-gradient(ellipse at 50% 25%,#133143,transparent 58%),#08121c;min-height:100dvh}
+header,.row,.stats,nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header b{letter-spacing:3px;font-size:17px}
+i,em{color:#65f3cf;font-style:normal}
+small{font:11px ui-monospace,monospace;letter-spacing:1px;color:#90b1c2}
+#world{height:clamp(185px,36dvh,350px);margin:10px 0}
+canvas{width:100%;height:100%;touch-action:none}
+h1{font-size:clamp(23px,6vw,32px);letter-spacing:-.7px;margin:6px 0}
+p{color:#adc3d2;line-height:1.45;margin:8px 0 15px}
+button,select{font:600 15px system-ui;color:inherit;background:#112435;border:1px solid #264254;border-radius:12px;padding:12px;min-height:46px;cursor:pointer}
+button:active{transform:scale(.98)}
+button:disabled{opacity:.45}
+select{width:100%;min-width:0;font-size:17px}
+.primary{background:#68efcc;color:#03251f;width:100%;border:0;font-size:17px;min-height:52px;margin-top:12px}
+.stats{border-block:1px solid #244050;padding:14px 0;margin:14px 0;font-size:17px;font-weight:650}
+.stats span{display:block;color:#9eb8ca;font-weight:400;font-size:12px;margin-bottom:4px}
+nav button{flex:1;font-size:13px;padding:8px 2px}
+.active{color:#73fcdc;border-color:#56d9b8;background:#103638}
+.list{display:grid;gap:6px;margin-top:10px}
+.list button,.line{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:6px;font-size:14px}
+.line{padding:9px;border-bottom:1px solid #203544}
+.line button{padding:7px}
+footer{text-align:center;color:#8aa5b7;font-size:12px;margin-top:15px}
+body.play #world{height:clamp(115px,20dvh,190px)}
+#reset{font-size:12px;padding:8px;min-height:36px}
+@media(max-width:365px){main{padding-inline:12px}.stats{font-size:15px}.list button{font-size:13px}}
